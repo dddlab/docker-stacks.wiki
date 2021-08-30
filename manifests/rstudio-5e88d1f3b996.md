@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-24T22:48:52Z
+* Build datetime: 2021-08-30T03:14:29Z
 * Docker image: dddlab/rstudio:5e88d1f3b996
 * Docker image size: 3.96GB
 * Git commit SHA: [5e88d1f3b996eb989a014074d13ad9c9ff39752d](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)
@@ -106,7 +106,7 @@ gitdb                     4.0.7                    pypi_0    pypi
 gitpython                 3.1.18                   pypi_0    pypi
 graphite2                 1.3.13            h58526e2_1001    conda-forge
 greenlet                  1.1.1            py39he80948d_0    conda-forge
-gsl                       2.6                  he838d99_2    conda-forge
+gsl                       2.7                  he838d99_0    conda-forge
 gxx_impl_linux-64         9.4.0                h03d3576_8    conda-forge
 gxx_linux-64              9.4.0                h0316aca_0    conda-forge
 harfbuzz                  2.9.0                h83ec7ef_0    conda-forge
@@ -227,7 +227,7 @@ pyzmq                     22.2.1           py39h37b5a0c_0    conda-forge
 r-askpass                 1.1               r41hcfec24a_2    conda-forge
 r-assertthat              0.2.1             r41hc72bb7e_2    conda-forge
 r-backports               1.2.1             r41hcfec24a_0    conda-forge
-r-base                    4.1.1                hb67fd72_0    conda-forge
+r-base                    4.1.1                hb93adac_1    conda-forge
 r-base64enc               0.1_3           r41hcfec24a_1004    conda-forge
 r-bit                     4.0.4             r41hcfec24a_0    conda-forge
 r-bit64                   4.0.5             r41hcfec24a_0    conda-forge
@@ -278,7 +278,7 @@ r-forecast                8.15              r41h6dc32e9_0    conda-forge
 r-fracdiff                1.5_1             r41hbfbffee_1    conda-forge
 r-fs                      1.5.0             r41h03ef668_0    conda-forge
 r-furrr                   0.2.3             r41hc72bb7e_0    conda-forge
-r-future                  1.21.0            r41hc72bb7e_0    conda-forge
+r-future                  1.22.1            r41hc72bb7e_0    conda-forge
 r-gargle                  1.2.0             r41hc72bb7e_0    conda-forge
 r-generics                0.1.0             r41hc72bb7e_0    conda-forge
 r-gert                    1.3.2             r41hbd84cd2_0    conda-forge
@@ -298,7 +298,7 @@ r-haven                   2.4.3             r41h2713e49_0    conda-forge
 r-hexbin                  1.28.2            r41h859d828_0    conda-forge
 r-highr                   0.9               r41hc72bb7e_0    conda-forge
 r-hms                     1.1.0             r41hc72bb7e_0    conda-forge
-r-htmltools               0.5.1.1           r41h03ef668_0    conda-forge
+r-htmltools               0.5.2             r41h03ef668_0    conda-forge
 r-htmlwidgets             1.5.3             r41hc72bb7e_0    conda-forge
 r-httpuv                  1.6.2             r41h03ef668_0    conda-forge
 r-httr                    1.4.2             r41hc72bb7e_0    conda-forge
@@ -399,12 +399,12 @@ r-shiny                   1.6.0             r41hc72bb7e_0    conda-forge
 r-slider                  0.2.2             r41hcfec24a_0    conda-forge
 r-sourcetools             0.1.7           r41h9c3ff4c_1002    conda-forge
 r-squarem                 2021.1            r41hc72bb7e_0    conda-forge
-r-stringi                 1.7.3             r41hcabe038_0    conda-forge
+r-stringi                 1.7.4             r41hcabe038_0    conda-forge
 r-stringr                 1.4.0             r41hc72bb7e_2    conda-forge
 r-survival                3.2_13            r41hcfec24a_0    conda-forge
 r-sys                     3.4               r41hcfec24a_0    conda-forge
 r-testthat                3.0.4             r41h03ef668_0    conda-forge
-r-tibble                  3.1.3             r41hcfec24a_0    conda-forge
+r-tibble                  3.1.4             r41hcfec24a_0    conda-forge
 r-tidymodels              0.1.3             r41hc72bb7e_0    conda-forge
 r-tidyr                   1.1.3             r41h03ef668_0    conda-forge
 r-tidyselect              1.1.1             r41hc72bb7e_0    conda-forge
@@ -460,7 +460,7 @@ tktable                   2.10                 hb7b940f_3    conda-forge
 tornado                   6.1              py39h3811e60_1    conda-forge
 tqdm                      4.62.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.0.5                      py_0    conda-forge
-typing-extensions         3.10.0.0                 pypi_0    pypi
+typing-extensions         3.10.0.1                 pypi_0    pypi
 tzdata                    2021a                he74cb21_1    conda-forge
 unixodbc                  2.3.9                hb166930_0    conda-forge
 urllib3                   1.26.6             pyhd8ed1ab_0    conda-forge
@@ -562,7 +562,7 @@ forecast      "forecast"      "8.15"
 fracdiff      "fracdiff"      "1.5-1"     
 fs            "fs"            "1.5.0"     
 furrr         "furrr"         "0.2.3"     
-future        "future"        "1.21.0"    
+future        "future"        "1.22.1"    
 gargle        "gargle"        "1.2.0"     
 generics      "generics"      "0.1.0"     
 gert          "gert"          "1.3.2"     
@@ -585,7 +585,7 @@ haven         "haven"         "2.4.3"
 hexbin        "hexbin"        "1.28.2"    
 highr         "highr"         "0.9"       
 hms           "hms"           "1.1.0"     
-htmltools     "htmltools"     "0.5.1.1"   
+htmltools     "htmltools"     "0.5.2"     
 htmlwidgets   "htmlwidgets"   "1.5.3"     
 httpuv        "httpuv"        "1.6.2"     
 httr          "httr"          "1.4.2"     
@@ -691,13 +691,13 @@ splines       "splines"       "4.1.1"
 SQUAREM       "SQUAREM"       "2021.1"    
 stats         "stats"         "4.1.1"     
 stats4        "stats4"        "4.1.1"     
-stringi       "stringi"       "1.7.3"     
+stringi       "stringi"       "1.7.4"     
 stringr       "stringr"       "1.4.0"     
 survival      "survival"      "3.2-13"    
 sys           "sys"           "3.4"       
 tcltk         "tcltk"         "4.1.1"     
 testthat      "testthat"      "3.0.4"     
-tibble        "tibble"        "3.1.3"     
+tibble        "tibble"        "3.1.4"     
 tidymodels    "tidymodels"    "0.1.3"     
 tidyr         "tidyr"         "1.1.3"     
 tidyselect    "tidyselect"    "1.1.1"     
