@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-30T03:14:29Z
+* Build datetime: 2021-09-06T03:14:38Z
 * Docker image: dddlab/rstudio:5e88d1f3b996
-* Docker image size: 3.96GB
+* Docker image size: 3.97GB
 * Git commit SHA: [5e88d1f3b996eb989a014074d13ad9c9ff39752d](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)
 * Git commit message:
 ```
@@ -39,7 +39,7 @@ Python 3.9.6
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.3 requests/2.26.0 CPython/3.9.6 Linux/5.8.0-1039-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.3 requests/2.26.0 CPython/3.9.6 Linux/5.8.0-1040-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -191,7 +191,7 @@ nest-asyncio              1.5.1              pyhd8ed1ab_0    conda-forge
 nodejs                    14.17.4              h92b4a50_0    conda-forge
 notebook                  6.4.3              pyha770c72_0    conda-forge
 oauthlib                  3.1.1              pyhd8ed1ab_0    conda-forge
-openssl                   1.1.1k               h7f98852_1    conda-forge
+openssl                   1.1.1l               h7f98852_0    conda-forge
 packaging                 21.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandoc                    2.14.1               h7f98852_0    conda-forge
@@ -236,7 +236,7 @@ r-blob                    1.2.2             r41hc72bb7e_0    conda-forge
 r-brew                    1.0_6           r41hc72bb7e_1003    conda-forge
 r-brio                    1.1.2             r41hcfec24a_0    conda-forge
 r-broom                   0.7.9             r41hc72bb7e_0    conda-forge
-r-bslib                   0.2.5.1           r41hc72bb7e_0    conda-forge
+r-bslib                   0.3.0             r41hc72bb7e_0    conda-forge
 r-cachem                  1.0.6             r41hcfec24a_0    conda-forge
 r-callr                   3.7.0             r41hc72bb7e_0    conda-forge
 r-caret                   6.0_88            r41hcfec24a_0    conda-forge
@@ -339,7 +339,7 @@ r-nlme                    3.1_152           r41h859d828_0    conda-forge
 r-nnet                    7.3_16            r41hcfec24a_0    conda-forge
 r-numderiv                2016.8_1.1        r41hc72bb7e_3    conda-forge
 r-nycflights13            1.0.2             r41hc72bb7e_0    conda-forge
-r-openssl                 1.4.4             r41he36bf35_0    conda-forge
+r-openssl                 1.4.5             r41he36bf35_0    conda-forge
 r-parallelly              1.27.0            r41hc72bb7e_0    conda-forge
 r-parsnip                 0.1.7             r41hc72bb7e_0    conda-forge
 r-patchwork               1.1.1             r41hc72bb7e_0    conda-forge
@@ -352,7 +352,7 @@ r-plogr                   0.2.0           r41hc72bb7e_1003    conda-forge
 r-plyr                    1.8.6             r41h03ef668_1    conda-forge
 r-praise                  1.0.0           r41hc72bb7e_1004    conda-forge
 r-prettyunits             1.1.1             r41hc72bb7e_1    conda-forge
-r-proc                    1.17.0.1          r41h03ef668_0    conda-forge
+r-proc                    1.18.0            r41h03ef668_0    conda-forge
 r-processx                3.5.2             r41hcfec24a_0    conda-forge
 r-prodlim                 2019.11.13        r41h03ef668_1    conda-forge
 r-progress                1.2.2             r41hc72bb7e_2    conda-forge
@@ -382,7 +382,7 @@ r-reshape2                1.4.4             r41h03ef668_1    conda-forge
 r-rex                     1.2.0             r41hc72bb7e_1    conda-forge
 r-rlang                   0.4.11            r41hcfec24a_0    conda-forge
 r-rmarkdown               2.10              r41hc72bb7e_0    conda-forge
-r-rodbc                   1.3_17            r41hcfec24a_0    conda-forge
+r-rodbc                   1.3_18            r41hcfec24a_0    conda-forge
 r-roxygen2                7.1.1             r41h03ef668_0    conda-forge
 r-rpart                   4.1_15            r41hcfec24a_2    conda-forge
 r-rprojroot               2.0.2             r41hc72bb7e_0    conda-forge
@@ -460,7 +460,7 @@ tktable                   2.10                 hb7b940f_3    conda-forge
 tornado                   6.1              py39h3811e60_1    conda-forge
 tqdm                      4.62.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.0.5                      py_0    conda-forge
-typing-extensions         3.10.0.1                 pypi_0    pypi
+typing-extensions         3.10.0.2                 pypi_0    pypi
 tzdata                    2021a                he74cb21_1    conda-forge
 unixodbc                  2.3.9                hb166930_0    conda-forge
 urllib3                   1.26.6             pyhd8ed1ab_0    conda-forge
@@ -518,7 +518,7 @@ blob          "blob"          "1.2.2"
 brew          "brew"          "1.0-6"     
 brio          "brio"          "1.1.2"     
 broom         "broom"         "0.7.9"     
-bslib         "bslib"         "0.2.5.1"   
+bslib         "bslib"         "0.3.0"     
 cachem        "cachem"        "1.0.6"     
 callr         "callr"         "3.7.0"     
 caret         "caret"         "6.0-88"    
@@ -627,7 +627,7 @@ nlme          "nlme"          "3.1-152"
 nnet          "nnet"          "7.3-16"    
 numDeriv      "numDeriv"      "2016.8-1.1"
 nycflights13  "nycflights13"  "1.0.2"     
-openssl       "openssl"       "1.4.4"     
+openssl       "openssl"       "1.4.5"     
 parallel      "parallel"      "4.1.1"     
 parallelly    "parallelly"    "1.27.0"    
 parsnip       "parsnip"       "0.1.7"     
@@ -641,7 +641,7 @@ plogr         "plogr"         "0.2.0"
 plyr          "plyr"          "1.8.6"     
 praise        "praise"        "1.0.0"     
 prettyunits   "prettyunits"   "1.1.1"     
-pROC          "pROC"          "1.17.0.1"  
+pROC          "pROC"          "1.18.0"    
 processx      "processx"      "3.5.2"     
 prodlim       "prodlim"       "2019.11.13"
 progress      "progress"      "1.2.2"     
@@ -671,7 +671,7 @@ reshape2      "reshape2"      "1.4.4"
 rex           "rex"           "1.2.0"     
 rlang         "rlang"         "0.4.11"    
 rmarkdown     "rmarkdown"     "2.10"      
-RODBC         "RODBC"         "1.3-17"    
+RODBC         "RODBC"         "1.3-18"    
 roxygen2      "roxygen2"      "7.1.1"     
 rpart         "rpart"         "4.1-15"    
 rprojroot     "rprojroot"     "2.0.2"     
