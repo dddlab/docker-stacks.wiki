@@ -26,6 +26,7 @@ Note that image tags like `python-3.9.6` will be updated just like the `latest` 
 
 |Date|Image|Links|
 |-|-|-|
+`2021-09-13T03:13:28Z`|`dddlab/rstudio:r-4.1.1`<br />`dddlab/rstudio:lab-3.1.7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/5e88d1f3b996eb989a014074d13ad9c9ff39752d/rstudio/Dockerfile)<br />[Build manifest](./rstudio-5e88d1f3b996)|
 `2021-09-06T03:14:38Z`|`dddlab/rstudio:r-4.1.1`<br />`dddlab/rstudio:lab-3.1.7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/5e88d1f3b996eb989a014074d13ad9c9ff39752d/rstudio/Dockerfile)<br />[Build manifest](./rstudio-5e88d1f3b996)|
 `2021-08-30T03:14:29Z`|`dddlab/rstudio:r-4.1.1`<br />`dddlab/rstudio:lab-3.1.7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/5e88d1f3b996eb989a014074d13ad9c9ff39752d/rstudio/Dockerfile)<br />[Build manifest](./rstudio-5e88d1f3b996)|
 `2021-08-24T22:48:52Z`|`dddlab/rstudio:r-4.1.1`<br />`dddlab/rstudio:lab-3.1.7`|[Git diff](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/5e88d1f3b996eb989a014074d13ad9c9ff39752d/rstudio/Dockerfile)<br />[Build manifest](./rstudio-5e88d1f3b996)|
