@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-13T03:13:28Z
+* Build datetime: 2021-09-20T03:15:13Z
 * Docker image: dddlab/rstudio:5e88d1f3b996
 * Docker image size: 3.97GB
 * Git commit SHA: [5e88d1f3b996eb989a014074d13ad9c9ff39752d](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)
@@ -39,7 +39,7 @@ Python 3.9.6
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.3 requests/2.26.0 CPython/3.9.6 Linux/5.8.0-1040-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.3 requests/2.26.0 CPython/3.9.6 Linux/5.8.0-1041-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -103,7 +103,7 @@ gettext                   0.19.8.1          h0b5b191_1005    conda-forge
 gfortran_impl_linux-64    9.4.0                h0003116_8    conda-forge
 gfortran_linux-64         9.4.0                hf0ab688_1    conda-forge
 gitdb                     4.0.7                    pypi_0    pypi
-gitpython                 3.1.18                   pypi_0    pypi
+gitpython                 3.1.24                   pypi_0    pypi
 graphite2                 1.3.13            h58526e2_1001    conda-forge
 greenlet                  1.1.1            py39he80948d_0    conda-forge
 gsl                       2.7                  he838d99_0    conda-forge
@@ -149,8 +149,8 @@ libev                     4.33                 h516909a_1    conda-forge
 libffi                    3.3                  h58526e2_2    conda-forge
 libgcc-devel_linux-64     9.4.0                hd854feb_8    conda-forge
 libgcc-ng                 11.1.0               hc902ee8_8    conda-forge
-libgfortran-ng            11.1.0               h69a702a_8    conda-forge
-libgfortran5              11.1.0               h6c583b3_8    conda-forge
+libgfortran-ng            11.2.0               h69a702a_8    conda-forge
+libgfortran5              11.2.0               h5c6108e_8    conda-forge
 libgit2                   1.1.1                hee63804_1    conda-forge
 libglib                   2.68.4               h3e27bee_0    conda-forge
 libgomp                   11.1.0               hc902ee8_8    conda-forge
@@ -196,7 +196,7 @@ packaging                 21.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandoc                    2.14.1               h7f98852_0    conda-forge
 pandocfilters             1.4.2                      py_1    conda-forge
-pango                     1.48.9               hb8ff022_0    conda-forge
+pango                     1.48.10              hb8ff022_0    conda-forge
 parso                     0.8.2              pyhd8ed1ab_0    conda-forge
 pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
@@ -266,7 +266,7 @@ r-digest                  0.6.27            r41h03ef668_0    conda-forge
 r-dplyr                   1.0.7             r41h03ef668_0    conda-forge
 r-dt                      0.19              r41hc72bb7e_0    conda-forge
 r-dtplyr                  1.1.0             r41hc72bb7e_0    conda-forge
-r-e1071                   1.7_8             r41h03ef668_0    conda-forge
+r-e1071                   1.7_9             r41h03ef668_0    conda-forge
 r-ellipsis                0.3.2             r41hcfec24a_0    conda-forge
 r-evaluate                0.14              r41hc72bb7e_2    conda-forge
 r-fansi                   0.4.2             r41hcfec24a_0    conda-forge
@@ -306,7 +306,7 @@ r-httr                    1.4.2             r41hc72bb7e_0    conda-forge
 r-ids                     1.0.1             r41hc72bb7e_1    conda-forge
 r-infer                   1.0.0             r41hc72bb7e_0    conda-forge
 r-ini                     0.3.1           r41hc72bb7e_1003    conda-forge
-r-ipred                   0.9_11            r41hcfec24a_0    conda-forge
+r-ipred                   0.9_12            r41hcfec24a_0    conda-forge
 r-irdisplay               1.0               r41hd8ed1ab_0    conda-forge
 r-irkernel                1.2               r41hc72bb7e_0    conda-forge
 r-isoband                 0.2.5             r41h03ef668_0    conda-forge
@@ -383,8 +383,8 @@ r-reprex                  2.0.1             r41hc72bb7e_0    conda-forge
 r-reshape2                1.4.4             r41h03ef668_1    conda-forge
 r-rex                     1.2.0             r41hc72bb7e_1    conda-forge
 r-rlang                   0.4.11            r41hcfec24a_0    conda-forge
-r-rmarkdown               2.10              r41hc72bb7e_0    conda-forge
-r-rodbc                   1.3_18            r41hcfec24a_0    conda-forge
+r-rmarkdown               2.11              r41hc72bb7e_0    conda-forge
+r-rodbc                   1.3_19            r41hcfec24a_0    conda-forge
 r-roxygen2                7.1.2             r41h03ef668_0    conda-forge
 r-rpart                   4.1_15            r41hcfec24a_2    conda-forge
 r-rprojroot               2.0.2             r41hc72bb7e_0    conda-forge
@@ -423,8 +423,8 @@ r-utf8                    1.2.2             r41hcfec24a_0    conda-forge
 r-uuid                    0.1_4             r41hcfec24a_1    conda-forge
 r-vctrs                   0.3.8             r41hcfec24a_1    conda-forge
 r-viridislite             0.4.0             r41hc72bb7e_0    conda-forge
-r-vroom                   1.5.4             r41h03ef668_0    conda-forge
-r-waldo                   0.3.0             r41hc72bb7e_0    conda-forge
+r-vroom                   1.5.5             r41h03ef668_0    conda-forge
+r-waldo                   0.3.1             r41hc72bb7e_0    conda-forge
 r-warp                    0.2.0             r41hcfec24a_1    conda-forge
 r-whisker                 0.4               r41hc72bb7e_1    conda-forge
 r-withr                   2.4.2             r41hc72bb7e_0    conda-forge
@@ -554,7 +554,7 @@ digest        "digest"        "0.6.27"
 dplyr         "dplyr"         "1.0.7"     
 DT            "DT"            "0.19"      
 dtplyr        "dtplyr"        "1.1.0"     
-e1071         "e1071"         "1.7-8"     
+e1071         "e1071"         "1.7-9"     
 ellipsis      "ellipsis"      "0.3.2"     
 evaluate      "evaluate"      "0.14"      
 fansi         "fansi"         "0.4.2"     
@@ -597,7 +597,7 @@ httr          "httr"          "1.4.2"
 ids           "ids"           "1.0.1"     
 infer         "infer"         "1.0.0"     
 ini           "ini"           "0.3.1"     
-ipred         "ipred"         "0.9-11"    
+ipred         "ipred"         "0.9-12"    
 IRdisplay     "IRdisplay"     "1.0"       
 IRkernel      "IRkernel"      "1.2"       
 isoband       "isoband"       "0.2.5"     
@@ -676,8 +676,8 @@ reprex        "reprex"        "2.0.1"
 reshape2      "reshape2"      "1.4.4"     
 rex           "rex"           "1.2.0"     
 rlang         "rlang"         "0.4.11"    
-rmarkdown     "rmarkdown"     "2.10"      
-RODBC         "RODBC"         "1.3-18"    
+rmarkdown     "rmarkdown"     "2.11"      
+RODBC         "RODBC"         "1.3-19"    
 roxygen2      "roxygen2"      "7.1.2"     
 rpart         "rpart"         "4.1-15"    
 rprojroot     "rprojroot"     "2.0.2"     
@@ -722,8 +722,8 @@ utils         "utils"         "4.1.1"
 uuid          "uuid"          "0.1-4"     
 vctrs         "vctrs"         "0.3.8"     
 viridisLite   "viridisLite"   "0.4.0"     
-vroom         "vroom"         "1.5.4"     
-waldo         "waldo"         "0.3.0"     
+vroom         "vroom"         "1.5.5"     
+waldo         "waldo"         "0.3.1"     
 warp          "warp"          "0.2.0"     
 whisker       "whisker"       "0.4"       
 withr         "withr"         "2.4.2"     
