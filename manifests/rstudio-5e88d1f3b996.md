@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-20T03:15:13Z
+* Build datetime: 2021-09-27T03:14:58Z
 * Docker image: dddlab/rstudio:5e88d1f3b996
-* Docker image size: 3.97GB
+* Docker image size: 3.98GB
 * Git commit SHA: [5e88d1f3b996eb989a014074d13ad9c9ff39752d](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)
 * Git commit message:
 ```
@@ -196,7 +196,7 @@ packaging                 21.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandoc                    2.14.1               h7f98852_0    conda-forge
 pandocfilters             1.4.2                      py_1    conda-forge
-pango                     1.48.10              hb8ff022_0    conda-forge
+pango                     1.48.10              hb8ff022_1    conda-forge
 parso                     0.8.2              pyhd8ed1ab_0    conda-forge
 pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
@@ -249,7 +249,7 @@ r-colorspace              2.0_2             r41hcfec24a_0    conda-forge
 r-commonmark              1.7             r41hcfec24a_1002    conda-forge
 r-conflicted              1.0.4             r41hc72bb7e_2    conda-forge
 r-covr                    3.5.1             r41h03ef668_0    conda-forge
-r-cpp11                   0.3.1             r41hc72bb7e_0    conda-forge
+r-cpp11                   0.4.0             r41hc72bb7e_0    conda-forge
 r-crayon                  1.4.1             r41hc72bb7e_0    conda-forge
 r-credentials             1.3.1             r41hc72bb7e_0    conda-forge
 r-crosstalk               1.1.1             r41hc72bb7e_0    conda-forge
@@ -262,7 +262,7 @@ r-devtools                2.4.2             r41hc72bb7e_0    conda-forge
 r-dials                   0.0.10            r41hc72bb7e_0    conda-forge
 r-dicedesign              1.9               r41hcfec24a_0    conda-forge
 r-diffobj                 0.3.4             r41hcfec24a_0    conda-forge
-r-digest                  0.6.27            r41h03ef668_0    conda-forge
+r-digest                  0.6.28            r41h03ef668_0    conda-forge
 r-dplyr                   1.0.7             r41h03ef668_0    conda-forge
 r-dt                      0.19              r41hc72bb7e_0    conda-forge
 r-dtplyr                  1.1.0             r41hc72bb7e_0    conda-forge
@@ -298,7 +298,7 @@ r-hardhat                 0.1.6             r41hc72bb7e_0    conda-forge
 r-haven                   2.4.3             r41h2713e49_0    conda-forge
 r-hexbin                  1.28.2            r41h859d828_0    conda-forge
 r-highr                   0.9               r41hc72bb7e_0    conda-forge
-r-hms                     1.1.0             r41hc72bb7e_0    conda-forge
+r-hms                     1.1.1             r41hc72bb7e_0    conda-forge
 r-htmltools               0.5.2             r41h03ef668_0    conda-forge
 r-htmlwidgets             1.5.4             r41hc72bb7e_0    conda-forge
 r-httpuv                  1.6.3             r41h03ef668_0    conda-forge
@@ -317,11 +317,11 @@ r-kernsmooth              2.23_20           r41h742201e_0    conda-forge
 r-knitr                   1.34              r41hc72bb7e_0    conda-forge
 r-labeling                0.4.2             r41hc72bb7e_0    conda-forge
 r-later                   1.2.0             r41h03ef668_0    conda-forge
-r-lattice                 0.20_44           r41hcfec24a_0    conda-forge
+r-lattice                 0.20_45           r41hcfec24a_0    conda-forge
 r-lava                    1.6.10            r41hc72bb7e_0    conda-forge
 r-lazyeval                0.2.2             r41hcfec24a_2    conda-forge
-r-lhs                     1.1.3             r41h03ef668_0    conda-forge
-r-lifecycle               1.0.0             r41hc72bb7e_0    conda-forge
+r-lhs                     1.1.3             r41h03ef668_1    conda-forge
+r-lifecycle               1.0.1             r41hc72bb7e_0    conda-forge
 r-listenv                 0.8.0             r41hc72bb7e_1    conda-forge
 r-lmtest                  0.9_38            r41h859d828_1    conda-forge
 r-lubridate               1.7.10            r41h03ef668_0    conda-forge
@@ -330,7 +330,7 @@ r-markdown                1.1               r41hcfec24a_1    conda-forge
 r-mass                    7.3_54            r41hcfec24a_0    conda-forge
 r-matrix                  1.3_4             r41he454529_0    conda-forge
 r-memoise                 2.0.0             r41hc72bb7e_0    conda-forge
-r-mgcv                    1.8_36            r41he454529_0    conda-forge
+r-mgcv                    1.8_37            r41he454529_0    conda-forge
 r-mime                    0.11              r41hcfec24a_0    conda-forge
 r-modeldata               0.1.1             r41hc72bb7e_0    conda-forge
 r-modelmetrics            1.2.2.2           r41h03ef668_1    conda-forge
@@ -345,7 +345,7 @@ r-parallelly              1.28.1            r41hc72bb7e_0    conda-forge
 r-parsnip                 0.1.7             r41hc72bb7e_0    conda-forge
 r-patchwork               1.1.1             r41hc72bb7e_0    conda-forge
 r-pbdzmq                  0.3_5             r41h42bf92c_1    conda-forge
-r-pillar                  1.6.2             r41hc72bb7e_0    conda-forge
+r-pillar                  1.6.3             r41hc72bb7e_0    conda-forge
 r-pkgbuild                1.2.0             r41hc72bb7e_0    conda-forge
 r-pkgconfig               2.0.3             r41hc72bb7e_1    conda-forge
 r-pkgload                 1.2.2             r41h03ef668_0    conda-forge
@@ -357,7 +357,7 @@ r-proc                    1.18.0            r41h03ef668_0    conda-forge
 r-processx                3.5.2             r41hcfec24a_0    conda-forge
 r-prodlim                 2019.11.13        r41h03ef668_1    conda-forge
 r-progress                1.2.2             r41hc72bb7e_2    conda-forge
-r-progressr               0.8.0             r41hc72bb7e_0    conda-forge
+r-progressr               0.9.0             r41hc72bb7e_0    conda-forge
 r-promises                1.2.0.1           r41h03ef668_0    conda-forge
 r-proxy                   0.4_26            r41hcfec24a_0    conda-forge
 r-ps                      1.6.0             r41hcfec24a_0    conda-forge
@@ -536,7 +536,7 @@ commonmark    "commonmark"    "1.7"
 compiler      "compiler"      "4.1.1"     
 conflicted    "conflicted"    "1.0.4"     
 covr          "covr"          "3.5.1"     
-cpp11         "cpp11"         "0.3.1"     
+cpp11         "cpp11"         "0.4.0"     
 crayon        "crayon"        "1.4.1"     
 credentials   "credentials"   "1.3.1"     
 crosstalk     "crosstalk"     "1.1.1"     
@@ -550,7 +550,7 @@ devtools      "devtools"      "2.4.2"
 dials         "dials"         "0.0.10"    
 DiceDesign    "DiceDesign"    "1.9"       
 diffobj       "diffobj"       "0.3.4"     
-digest        "digest"        "0.6.27"    
+digest        "digest"        "0.6.28"    
 dplyr         "dplyr"         "1.0.7"     
 DT            "DT"            "0.19"      
 dtplyr        "dtplyr"        "1.1.0"     
@@ -589,7 +589,7 @@ hardhat       "hardhat"       "0.1.6"
 haven         "haven"         "2.4.3"     
 hexbin        "hexbin"        "1.28.2"    
 highr         "highr"         "0.9"       
-hms           "hms"           "1.1.0"     
+hms           "hms"           "1.1.1"     
 htmltools     "htmltools"     "0.5.2"     
 htmlwidgets   "htmlwidgets"   "1.5.4"     
 httpuv        "httpuv"        "1.6.3"     
@@ -608,11 +608,11 @@ KernSmooth    "KernSmooth"    "2.23-20"
 knitr         "knitr"         "1.34"      
 labeling      "labeling"      "0.4.2"     
 later         "later"         "1.2.0"     
-lattice       "lattice"       "0.20-44"   
+lattice       "lattice"       "0.20-45"   
 lava          "lava"          "1.6.10"    
 lazyeval      "lazyeval"      "0.2.2"     
 lhs           "lhs"           "1.1.3"     
-lifecycle     "lifecycle"     "1.0.0"     
+lifecycle     "lifecycle"     "1.0.1"     
 listenv       "listenv"       "0.8.0"     
 lmtest        "lmtest"        "0.9-38"    
 lubridate     "lubridate"     "1.7.10"    
@@ -622,7 +622,7 @@ MASS          "MASS"          "7.3-54"
 Matrix        "Matrix"        "1.3-4"     
 memoise       "memoise"       "2.0.0"     
 methods       "methods"       "4.1.1"     
-mgcv          "mgcv"          "1.8-36"    
+mgcv          "mgcv"          "1.8-37"    
 mime          "mime"          "0.11"      
 modeldata     "modeldata"     "0.1.1"     
 ModelMetrics  "ModelMetrics"  "1.2.2.2"   
@@ -638,7 +638,7 @@ parallelly    "parallelly"    "1.28.1"
 parsnip       "parsnip"       "0.1.7"     
 patchwork     "patchwork"     "1.1.1"     
 pbdZMQ        "pbdZMQ"        "0.3-5"     
-pillar        "pillar"        "1.6.2"     
+pillar        "pillar"        "1.6.3"     
 pkgbuild      "pkgbuild"      "1.2.0"     
 pkgconfig     "pkgconfig"     "2.0.3"     
 pkgload       "pkgload"       "1.2.2"     
@@ -650,7 +650,7 @@ pROC          "pROC"          "1.18.0"
 processx      "processx"      "3.5.2"     
 prodlim       "prodlim"       "2019.11.13"
 progress      "progress"      "1.2.2"     
-progressr     "progressr"     "0.8.0"     
+progressr     "progressr"     "0.9.0"     
 promises      "promises"      "1.2.0.1"   
 proxy         "proxy"         "0.4-26"    
 ps            "ps"            "1.6.0"     
