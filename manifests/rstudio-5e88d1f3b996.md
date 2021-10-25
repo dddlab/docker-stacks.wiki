@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-18T03:16:21Z
+* Build datetime: 2021-10-25T03:14:32Z
 * Docker image: dddlab/rstudio:5e88d1f3b996
 * Docker image size: 3.99GB
 * Git commit SHA: [5e88d1f3b996eb989a014074d13ad9c9ff39752d](https://github.com/jupyter/docker-stacks/commit/5e88d1f3b996eb989a014074d13ad9c9ff39752d)
@@ -102,7 +102,7 @@ gcc_linux-64              9.4.0                h391b98a_1    conda-forge
 gettext                   0.19.8.1          h0b5b191_1005    conda-forge
 gfortran_impl_linux-64    9.4.0               h0003116_11    conda-forge
 gfortran_linux-64         9.4.0                hf0ab688_1    conda-forge
-gitdb                     4.0.7                    pypi_0    pypi
+gitdb                     4.0.9                    pypi_0    pypi
 gitpython                 3.1.24                   pypi_0    pypi
 graphite2                 1.3.13            h58526e2_1001    conda-forge
 greenlet                  1.1.1            py39he80948d_0    conda-forge
@@ -346,7 +346,7 @@ r-parallelly              1.28.1            r41hc72bb7e_0    conda-forge
 r-parsnip                 0.1.7             r41hc72bb7e_0    conda-forge
 r-patchwork               1.1.1             r41hc72bb7e_0    conda-forge
 r-pbdzmq                  0.3_5             r41h42bf92c_1    conda-forge
-r-pillar                  1.6.3             r41hc72bb7e_0    conda-forge
+r-pillar                  1.6.4             r41hc72bb7e_0    conda-forge
 r-pkgbuild                1.2.0             r41hc72bb7e_0    conda-forge
 r-pkgconfig               2.0.3             r41hc72bb7e_1    conda-forge
 r-pkgload                 1.2.3             r41h03ef668_0    conda-forge
@@ -383,7 +383,7 @@ r-repr                    1.1.3             r41h785f33e_0    conda-forge
 r-reprex                  2.0.1             r41hc72bb7e_0    conda-forge
 r-reshape2                1.4.4             r41h03ef668_1    conda-forge
 r-rex                     1.2.0             r41hc72bb7e_1    conda-forge
-r-rlang                   0.4.11            r41hcfec24a_0    conda-forge
+r-rlang                   0.4.12            r41hcfec24a_0    conda-forge
 r-rmarkdown               2.11              r41hc72bb7e_0    conda-forge
 r-rodbc                   1.3_19            r41hcfec24a_0    conda-forge
 r-roxygen2                7.1.2             r41h03ef668_0    conda-forge
@@ -431,7 +431,7 @@ r-whisker                 0.4               r41hc72bb7e_1    conda-forge
 r-withr                   2.4.2             r41hc72bb7e_0    conda-forge
 r-workflows               0.2.4             r41hc72bb7e_0    conda-forge
 r-workflowsets            0.1.0             r41hc72bb7e_0    conda-forge
-r-xfun                    0.26              r41h03ef668_0    conda-forge
+r-xfun                    0.27              r41h03ef668_0    conda-forge
 r-xml2                    1.3.2             r41h03ef668_1    conda-forge
 r-xopen                   1.0.0           r41hc72bb7e_1003    conda-forge
 r-xtable                  1.8_4             r41hc72bb7e_3    conda-forge
@@ -453,7 +453,7 @@ send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
 setuptools                57.4.0           py39hf3d152e_0    conda-forge
 simpervisor               0.4                      pypi_0    pypi
 six                       1.16.0             pyh6c4a22f_0    conda-forge
-smmap                     4.0.0                    pypi_0    pypi
+smmap                     5.0.0                    pypi_0    pypi
 sniffio                   1.2.0            py39hf3d152e_1    conda-forge
 sqlalchemy                1.4.23           py39h3811e60_0    conda-forge
 sqlite                    3.36.0               h9cd32fc_0    conda-forge
@@ -640,7 +640,7 @@ parallelly    "parallelly"    "1.28.1"
 parsnip       "parsnip"       "0.1.7"     
 patchwork     "patchwork"     "1.1.1"     
 pbdZMQ        "pbdZMQ"        "0.3-5"     
-pillar        "pillar"        "1.6.3"     
+pillar        "pillar"        "1.6.4"     
 pkgbuild      "pkgbuild"      "1.2.0"     
 pkgconfig     "pkgconfig"     "2.0.3"     
 pkgload       "pkgload"       "1.2.3"     
@@ -677,7 +677,7 @@ repr          "repr"          "1.1.3"
 reprex        "reprex"        "2.0.1"     
 reshape2      "reshape2"      "1.4.4"     
 rex           "rex"           "1.2.0"     
-rlang         "rlang"         "0.4.11"    
+rlang         "rlang"         "0.4.12"    
 rmarkdown     "rmarkdown"     "2.11"      
 RODBC         "RODBC"         "1.3-19"    
 roxygen2      "roxygen2"      "7.1.2"     
@@ -731,7 +731,7 @@ whisker       "whisker"       "0.4"
 withr         "withr"         "2.4.2"     
 workflows     "workflows"     "0.2.4"     
 workflowsets  "workflowsets"  "0.1.0"     
-xfun          "xfun"          "0.26"      
+xfun          "xfun"          "0.27"      
 xml2          "xml2"          "1.3.2"     
 xopen         "xopen"         "1.0.0"     
 xtable        "xtable"        "1.8-4"     
